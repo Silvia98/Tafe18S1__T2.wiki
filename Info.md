@@ -4,7 +4,7 @@ Project name - Start_Finance project
 
 	A list of major activities - 
 
-Silvia Shahrin -  Personal Info
+Silvia Shahrin -  Contact Details
 
 Yang Wang - Appointments
 
